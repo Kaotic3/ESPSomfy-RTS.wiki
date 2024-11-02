@@ -1,5 +1,7 @@
 # Material
 
+This is a list of all of the items that you will need to build the ESPSomfy-RTS.
+
 ### Wireless Tag WT32-ETH01
 https://www.amazon.co.uk/Nagoyuki-WT32-ETH01-Embedded-Networking-Bluetooth-Black/dp/B0CHNT69NL/
 https://www.amazon.com/EC-Buying-WT32-ETH01-Development-Bluetooth/dp/B09Z298QJQ
