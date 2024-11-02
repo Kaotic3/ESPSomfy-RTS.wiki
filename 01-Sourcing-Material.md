@@ -22,4 +22,4 @@ https://www.amazon.co.uk/Elegoo-120pcs-Multicolored-Breadboard-arduino-colorful/
 
 ### Power(?)
 
-
+## Alternative ESP32 and CC1101 are listed here: [link to alternatives]
