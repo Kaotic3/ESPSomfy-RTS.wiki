@@ -12,7 +12,7 @@ Connect the wires according to this diagram:
 
 ### Using ESPHome Web
 
-At https://web.esphome.io/ website.
+https://web.esphome.io/
 
 Download the SomfyController.onboard.esp32.bin file from the releases section of this repository
 
