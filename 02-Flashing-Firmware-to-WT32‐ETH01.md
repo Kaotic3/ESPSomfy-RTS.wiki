@@ -12,7 +12,7 @@ Connect the wires according to this diagram:
 
 ### Using ESPHome Web
 
-https://web.esphome.io/
+[ESPHome](https://web.esphome.io/)
 
 We will flash the required firmware to the WT32-ETH01.
 
