@@ -22,11 +22,4 @@ https://www.amazon.co.uk/Elegoo-120pcs-Multicolored-Breadboard-arduino-colorful/
 
 ### Power(?)
 
-## Step One
-
-Connect the USB to TTL Serial Adapter to your WTH32-ETH01:
-
-[image of connection]
-
-Connect the wires according to this diagram:
 
